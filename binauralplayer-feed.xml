@@ -13,5 +13,18 @@
       <pubDate>2026-07-04 12:00:00</pubDate>
     </item>
 
+    <item>
+      <title>"Audio but no video" - known Flatpak codec issue (fix inside)</title>
+      <description>If video plays audio but shows no picture, your system's codecs-extra Flatpak extension was likely removed by a cleanup operation (flatpak uninstall --unused, KDE Discover cleanup, or an automatic manager). This is a known Flatpak issue, not a BinauralPlayer bug.
+
+Fix: flatpak install flathub org.freedesktop.Platform.codecs-extra//25.08-extra
+
+Prevent it: flatpak pin org.freedesktop.Platform.codecs-extra//25.08-extra
+
+Details: https://github.com/flatpak/flatpak/issues/6820</description>
+      <link>https://github.com/flatpak/flatpak/issues/6820</link>
+      <pubDate>2026-12-24 12:00:00</pubDate>
+    </item>
+
   </channel>
 </rss>
