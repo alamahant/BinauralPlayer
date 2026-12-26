@@ -102,6 +102,15 @@
 
   <releases>
 
+<release version="1.7.5" date="2026-12-26">
+  <description>
+    <p>Release v1.7.5:</p>
+    <ul>
+      <li>Updated yt-dlp and quickjs to their latest versions</li>
+    </ul>
+  </description>
+</release>
+
 <release version="1.7.4" date="2026-11-11">
   <description>
     <p>Release v1.7.4:</p>

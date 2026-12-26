@@ -1,5 +1,11 @@
 # Changelog 
 
+## [2026-12-26] - Release v1.7.5
+
+### Changed
+- **Maintenance**
+  - Updated yt-dlp and quickjs to their latest versions
+
 ## [2026-11-11] - Release v1.7.4
 
 ### Fixed

@@ -10,7 +10,7 @@ int main(int argc, char *argv[])
 {
     QApplication::setApplicationName("BinauralPlayer");
     QApplication::setOrganizationName("Alamahant");
-    QApplication::setApplicationVersion("1.7.4");
+    QApplication::setApplicationVersion("1.7.5");
 
 #ifdef Q_OS_WIN
     QSettings::setDefaultFormat(QSettings::IniFormat);
